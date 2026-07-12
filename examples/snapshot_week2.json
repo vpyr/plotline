@@ -1,0 +1,6 @@
+[
+  {"id": "L1", "title": "2BR apartment near park", "price": 430000, "area_m2": 75, "rooms": 2, "neighborhood": "Centro", "address": "Rua A 100"},
+  {"id": "L2", "title": "3BR family flat", "price": 620000, "area_m2": 95, "rooms": 3, "neighborhood": "Centro", "address": "Rua B 200"},
+  {"id": "L3-NEW", "title": "Studio relisted", "price": 275000, "area_m2": 40, "rooms": 1, "neighborhood": "Centro", "address": "Rua C 300"},
+  {"id": "L6", "title": "New listing 1BR", "price": 350000, "area_m2": 50, "rooms": 1, "neighborhood": "Jardins", "address": "Av F 600"}
+]

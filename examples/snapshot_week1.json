@@ -1,0 +1,10 @@
+[
+  {"id": "L1", "title": "2BR apartment near park", "price": 450000, "area_m2": 75, "rooms": 2, "neighborhood": "Centro", "address": "Rua A 100"},
+  {"id": "L2", "title": "3BR family flat", "price": 620000, "area_m2": 95, "rooms": 3, "neighborhood": "Centro", "address": "Rua B 200"},
+  {"id": "L3", "title": "Studio", "price": 280000, "area_m2": 40, "rooms": 1, "neighborhood": "Centro", "address": "Rua C 300"},
+  {"id": "L4", "title": "Cheap fixer-upper", "price": 300000, "area_m2": 80, "rooms": 2, "neighborhood": "Centro", "address": "Rua D 400"},
+  {"id": "L5", "title": "Luxury penthouse", "price": 1200000, "area_m2": 120, "rooms": 3, "neighborhood": "Jardins", "address": "Av E 500"},
+  {"id": "BAD1", "title": "broken price", "price": 0, "area_m2": 60, "rooms": 2, "neighborhood": "Centro", "address": "Rua X 1"},
+  {"id": "BAD2", "title": "impossible area", "price": 500000, "area_m2": 5, "rooms": 1, "neighborhood": "Centro", "address": "Rua X 2"},
+  {"id": "BAD3", "title": "no neighborhood", "price": 400000, "area_m2": 70, "rooms": 2, "neighborhood": "", "address": "Rua X 3"}
+]
